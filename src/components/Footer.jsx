@@ -45,7 +45,7 @@ const Footer = () => {
             </a>
 
             {/* Instagram */}
-            <a href="https://instagram.com/tekflas" target="_blank" rel="noreferrer" style={styles.contactLink}>
+            <a href="https://www.instagram.com/tekflashuseyinusta" target="_blank" rel="noreferrer" style={styles.contactLink}>
               <Instagram size={20} color="#fca311" />
               <span>Instagram</span>
             </a>
